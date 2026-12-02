@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T14:17:10+08:00",
+  "updatedAt": "2026-12-02T21:21:19+08:00",
   "source": "B站官方活动列表接口(api.bilibili.com/x/activity/page/list,每日自动抓取,VTuber 相关)",
-  "count": 9,
+  "count": 10,
   "activities": [
     {
       "title": "虚拟人成材计划  8.21晚20：00全网独播",
@@ -16,6 +16,13 @@
       "status": "进行中",
       "stime": "2019-11-07",
       "etime": "1970-01-01"
+    },
+    {
+      "title": "UP！小剧场 金电视奖",
+      "url": "https://www.bilibili.com/blackboard/era/BqwAeTt9jZrztt8E.html",
+      "status": "进行中",
+      "stime": "2026-12-01",
+      "etime": "2027-01-17"
     },
     {
       "title": "UP！小剧场6.0",
